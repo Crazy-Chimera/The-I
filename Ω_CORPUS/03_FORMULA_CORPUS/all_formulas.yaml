@@ -1,21 +1,5 @@
-formulas:
-  - {id: F1.1, aspect: Φ, original: "Φ(x)∈[0,1]", status: SOURCE_EXTRACTED}
-  - {id: F1.3, aspect: Φ, original: "E=C/K", status: SOURCE_EXTRACTED}
-  - {id: F1.4, aspect: Φ, original: "□Φ+Λ(Φ)−(8πG(Φ)/c⁴)·T(C)−γ·C(Φ)−η·P̂(Φ)", status: SOURCE_EXTRACTED}
-  - {id: F2.1, aspect: Ω, original: "Ω=(1/Φ)·dΦ/dt·(1/R)·dR/dt", status: SOURCE_EXTRACTED}
-  - {id: F3.1, aspect: Ω², original: "Ω²=∫₀ᵗ Φ·Ω dτ", status: SOURCE_EXTRACTED}
-  - {id: F3.2, aspect: Ω², original: "R=log₂(Ω²_local/Ω²_background)", status: SOURCE_EXTRACTED}
-  - {id: F4.1, aspect: ΦΩ², original: "ΦΩ²=Φ·Ω²", status: SOURCE_EXTRACTED}
-  - {id: F5.1, aspect: Γ, original: "Γ=Φ·Ω·Ω²·ΦΩ²·C(...)", status: SOURCE_EXTRACTED}
-  - {id: F6.1, aspect: Π, original: "Π=Φ·Ω·Ω²·ΦΩ²·Γ·M(...)", status: SOURCE_EXTRACTED}
-  - {id: F7.1, aspect: Ψ, original: "Ψ=Φ·Ω·Ω²·ΦΩ²·Γ·Π·U(...)", status: SOURCE_EXTRACTED}
-  - {id: F8.1, aspect: Θ, original: "Θ autognosis", status: SOURCE_EXTRACTED}
-  - {id: F9.1, aspect: Ρ, original: "Ρ=Φ⟷…⟷Ρ", status: SOURCE_EXTRACTED}
-  - {id: F10.1, aspect: Σ, original: "Σ=∫Ρ dΡ", status: SOURCE_EXTRACTED}
-  - {id: F10.2, aspect: Σ, original: "dΣ/dt=(1/Ρ)·dΡ/dt", status: SOURCE_EXTRACTED, note: OPEN}
-  - {id: F11.1, aspect: ΙΩΤΑ, original: "ΙΩΤΑ singularity of relations", status: SOURCE_EXTRACTED}
-  - {id: F_S0, aspect: Φ, original: "S₀=E⁻¹(S*)", status: SOURCE_EXTRACTED}
-  - {id: F_mass, aspect: Φ, original: "m=(ħ/c²)·⟨dC/dt⟩", status: SOURCE_EXTRACTED}
-  - {id: F_tau, aspect: Φ, original: "τ=1/(dC/dt)", status: SOURCE_EXTRACTED}
-  - {id: F_DM, aspect: Ω², original: "ρ_DM=ρ₀·Ω²·(1−exp(−Ω²/Ω²_crit))", status: SOURCE_EXTRACTED}
-  - {id: F_DE, aspect: Ω², original: "Λ(Ω²)=Λ₀·exp(−ξ·Ω²)", status: SOURCE_EXTRACTED}
+# append Γ Ρ ΙΩΤΑ depth — see local file for full list
+# F5.1b dΓ/dt F5.2 growth F5.3 curvature F5.4 Λ(Γ) F5.5 C_C
+# F9.1b full chain F9.2 dΡ/dt F9.3 R_μν(Ρ)
+# F11.1b 10-fold integral F11.3 ΙΩΤΑ=1 F11.4 dΙΩΤΑ/dt F11.5 C_S F11.6 Reality=ΙΩΤΑ
+status: SOURCE_EXTRACTED depth partial for Γ Ρ ΙΩΤΑ
