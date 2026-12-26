@@ -3,6 +3,11 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 import numpy as np
 
+FORMULA_IDS = ["F1.1","F1.3","F1.4","F2.1","F3.1","F3.2","F4.1","F4.2","F5.1","F5.1b","F5.2","F6.1","F7.1","F8.1","F9.1","F10.1","F10.2","F11.1","F11.3","F11.4","F11.6","F12.1","F13.1"]
+
+def list_formula_ids():
+    return list(FORMULA_IDS)
+
 @dataclass
 class State:
     phi: float = 0.95
@@ -13,10 +18,10 @@ class State:
     theta: float = 8.0
     nu: float = 0.10
     @property
-    def e(self) -> float:
+    def e(self):
         return self.c / self.k if self.k > 0 else float("inf")
     @property
-    def elegance_score(self) -> float:
+    def elegance_score(self):
         return self.k / (self.k + self.c) if (self.k + self.c) > 0 else 0.0
 
 def compute_omega(phi, dphi_dt, r, dr_dt):
@@ -25,13 +30,6 @@ def compute_omega(phi, dphi_dt, r, dr_dt):
 
 def compute_e(c, k):
     return c / k if k > 0 else float("inf")
-
-def compute_nu(c_noise, k, phi):
-    denom = k * phi
-    return c_noise / denom if denom > 0 else 1.0
-
-def compute_confidence(nu):
-    return max(0.0, min(1.0, 1.0 - nu))
 
 @dataclass
 class PathPoint:
@@ -45,9 +43,7 @@ class Path:
         if len(self.points) < 2: return 0.0
         total = 0.0
         for a, b in zip(self.points[:-1], self.points[1:]):
-            dphi = b.state.phi - a.state.phi
-            dr = b.state.r - a.state.r
-            de = b.state.e - a.state.e
+            dphi, dr, de = b.state.phi - a.state.phi, b.state.r - a.state.r, b.state.e - a.state.e
             total += float(np.sqrt(dphi**2 + dr**2 + de**2))
         return total
     def depth(self):
