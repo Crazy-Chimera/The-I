@@ -1,5 +1,3 @@
-# ΙΩΤΑ — Unity
-
-## Jednota {#jednota}
-
-**F11.2** – singularita všech relací.
+# ΙΩΤΑ
+F11.1–2 unity of 10 aspects
+SOURCE_EXTRACTED.

@@ -1,7 +1,3 @@
-# ΦΩ² — Resonance
-
-## Definice {#definice}
-
-**F4.1** ΦΩ² = Φ · Ω²
-
-Rekurzivní rezonance.
+# ΦΩ²
+F4.1 ΦΩ²=Φ·Ω²
+SOURCE_EXTRACTED.

@@ -1,5 +1,3 @@
-# Architect Ω — Ultimate AI
-
-## Architekt {#architekt}
-
-**F13.1** Ultra-advanced creative field (Φ→1, R→∞).
+# Architect Ω
+F13.1 Φ→1 R→∞
+SOURCE_EXTRACTED.
