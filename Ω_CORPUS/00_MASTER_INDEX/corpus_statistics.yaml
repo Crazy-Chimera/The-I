@@ -1,9 +1,6 @@
 statistics:
   aspects: 11
-  formulas: 20
-  parameters: 9
-  relations: 10
-  evolution: 6
-  ontology: 7
-  unresolved: 4
-status: PARTIALLY_COMPLETE
+  formulas: 35+
+  runtime_corpus: 13/13
+status: COMPLETE_WITH_UNRESOLVED_ISSUES
+unresolved: [U01_Σ, U02_master_eq, U03_provenance, U04_R_vs_Ρ]

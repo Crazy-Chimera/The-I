@@ -1,5 +1,4 @@
-# Ω_CORPUS v1
-Klasifikace: **PARTIALLY_COMPLETE**
-20 formulas · 9 params · 10 relations · U01–U04 open
-Next: Fáze B full PDF depth extraction
+# Ω_CORPUS v1.1
+**COMPLETE_WITH_UNRESOLVED_ISSUES**
+13/13 layers · 35+ formulas · U01–U04 open
 SOURCE_EXTRACTED ≠ MATHEMATICALLY_VERIFIED
