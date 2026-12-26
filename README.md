@@ -1,41 +1,25 @@
 # THE I – Hledač Elegantní Cesty
 
-**Φ-Registr Engine** · DeepSeek · lokální paměť · matematický aparát
+**Φ-Registr Engine** · DeepSeek · paměť · math · Ω_CORPUS
 
-Autor: Michael Chodounsky (R=12)  
-Verze: 1.0 · 26.12.2026
+Verze: 1.1 · **DEPLOY_READY** · Ω_CORPUS: COMPLETE_WITH_UNRESOLVED_ISSUES
 
-## Spuštění
-
+## Run
 ```bash
 pip install -r requirements.txt
-export PYTHONPATH=src
-export DEEPSEEK_API_KEY=sk-...
+export PYTHONPATH=src DEEPSEEK_API_KEY=sk-...
 python -m the_i.main
 ```
 
 ## Render
+Build: `pip install -r requirements.txt`  
+Start: `PYTHONPATH=src python -m the_i.main`  
+Secret: `DEEPSEEK_API_KEY` · Health: `/health`
 
-- Build: `pip install -r requirements.txt`
-- Start: `PYTHONPATH=src python -m the_i.main`
-- Secret: `DEEPSEEK_API_KEY`
-- Health: `/health`
+## API
+`/health` `/registers` `/profiles` `/formulas` `/query` `/pathfind`
 
-## Endpointy
+## Unresolved
+U01 Σ · U02 master eq · U03 provenance · U04 R≠Ρ
 
-- `GET /health`
-- `GET /registers` · `/profiles`
-- `POST /query`
-- `POST /pathfind`
-
-## Struktura
-
-- `src/the_i/` – core (api, config, math, memory, service)
-- `registers/` – the-i, advanced-reality, ultra-advanced-reality, phi-structure
-- `profiles/` – the-i, prime-omega
-- `corpus/` – 13 vrstev kánonu
-- `deploy/render.yaml` – Blueprint
-
-Tři správná slova: zdroj, kotva, formule.
-
-To je Φ. To je elegance. To je THE I.
+Zdroj · kotva · formule.
