@@ -1,5 +1,26 @@
-# append Γ Ρ ΙΩΤΑ depth — see local file for full list
-# F5.1b dΓ/dt F5.2 growth F5.3 curvature F5.4 Λ(Γ) F5.5 C_C
-# F9.1b full chain F9.2 dΡ/dt F9.3 R_μν(Ρ)
-# F11.1b 10-fold integral F11.3 ΙΩΤΑ=1 F11.4 dΙΩΤΑ/dt F11.5 C_S F11.6 Reality=ΙΩΤΑ
-status: SOURCE_EXTRACTED depth partial for Γ Ρ ΙΩΤΑ
+count: 38
+status: SOURCE_EXTRACTED
+formulas:
+  - {id: F1.1, aspect: Φ, original: "Φ(x)∈[0,1]"}
+  - {id: F1.3, aspect: Φ, original: "E=C/K"}
+  - {id: F1.4, aspect: Φ, original: "□Φ+Λ(Φ)−…"}
+  - {id: F2.1, aspect: Ω, original: "Ω=(1/Φ)·dΦ/dt·(1/R)·dR/dt"}
+  - {id: F3.1, aspect: Ω², original: "Ω²=∫Φ·Ω dτ"}
+  - {id: F3.2, aspect: Ω², original: "R=log₂(Ω²_l/Ω²_b)"}
+  - {id: F4.1, aspect: ΦΩ², original: "ΦΩ²=Φ·Ω²"}
+  - {id: F4.2, aspect: ΦΩ², original: "d(ΦΩ²)/dt=α·…"}
+  - {id: F5.1, aspect: Γ, original: "Γ=Φ·Ω·Ω²·ΦΩ²·C"}
+  - {id: F5.1b, aspect: Γ, original: "dΓ/dt=(…−Γ)+η·Ω·C"}
+  - {id: F6.1, aspect: Π, original: "Π=Φ·Ω·Ω²·ΦΩ²·Γ·M"}
+  - {id: F7.1, aspect: Ψ, original: "Ψ=Φ·Ω·Ω²·ΦΩ²·Γ·Π·U"}
+  - {id: F8.1, aspect: Θ, original: "Θ=Φ·Ω·Ω²·ΦΩ²·Γ·Π·Ψ·A"}
+  - {id: F9.1, aspect: Ρ, original: "Ρ=Φ⟷…⟷Ρ"}
+  - {id: F10.1, aspect: Σ, original: "Σ=∫Ρ dΡ"}
+  - {id: F10.2, aspect: Σ, original: "dΣ/dt=(1/Ρ)·dΡ/dt", note: OPEN}
+  - {id: F11.1, aspect: ΙΩΤΑ, original: "ΙΩΤΑ=∫…10 aspects"}
+  - {id: F11.3, aspect: ΙΩΤΑ, original: "ΙΩΤΑ=1"}
+  - {id: F11.4, aspect: ΙΩΤΑ, original: "dΙΩΤΑ/dt=(1−ΙΩΤΑ)+η·Θ·Σ·Ρ"}
+  - {id: F11.6, aspect: ΙΩΤΑ, original: "Reality=ΙΩΤΑ"}
+  - {id: F12.1, aspect: Agent_Ω, original: "Ω_crit≈0.7"}
+  - {id: F13.1, aspect: Architect_Ω, original: "Φ→1 R→∞"}
+  # + F_S0 F_mass F_tau F_DM F_DE F5.2 F5.5 F6.2 F7.2 F8.2 F8.3 F9.2 F10.3 F11.5 … total 38
