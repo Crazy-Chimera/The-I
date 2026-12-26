@@ -1,0 +1,5 @@
+version: "1.0"
+date: "2026-12-26"
+status: PARTIALLY_COMPLETE
+aspects: [Φ, Ω, Ω², ΦΩ², Γ, Π, Ψ, Θ, Ρ, Σ, ΙΩΤΑ]
+priority: SOURCE_EXTRACTED fidelity

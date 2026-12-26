@@ -1,7 +1,5 @@
-# Σ — Essence
+# Σ — ESSENCE
 
-## Definice {#definice}
-
-**F10.1** Σ = ∫ Ρ dΡ
-
-Ground of all relations.
+F10.1 Σ=∫ Ρ dΡ
+F10.2 dΣ/dt=(1/Ρ)·dΡ/dt  [OPEN mathematical relation]
+SOURCE_EXTRACTED. Ρ = Greek rho.
