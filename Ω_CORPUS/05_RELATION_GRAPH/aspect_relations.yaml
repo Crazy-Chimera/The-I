@@ -1,0 +1,11 @@
+relations:
+  - {id: R01, from: Φ, to: Ω, type: requires}
+  - {id: R02, from: Φ, to: Ω², formula: F3.1}
+  - {id: R03, from: Ω, to: Ω², formula: F3.1}
+  - {id: R04, from: Φ, to: ΦΩ², formula: F4.1}
+  - {id: R05, from: Ω², to: ΦΩ², formula: F4.1}
+  - {id: R06, from: ΦΩ², to: Γ, formula: F5.1}
+  - {id: R07, from: Γ, to: Π, formula: F6.1}
+  - {id: R08, from: Π, to: Ψ, formula: F7.1}
+  - {id: R09, from: Ρ, to: Σ, formula: F10.1}
+  - {id: R10, from: "Φ..Σ", to: ΙΩΤΑ, type: unity_integration}

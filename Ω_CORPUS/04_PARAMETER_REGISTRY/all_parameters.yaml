@@ -1,0 +1,12 @@
+parameters:
+  - {id: P_PHI, symbol: Φ, aspect: Φ, range: "[0,1]", role: entanglement_density}
+  - {id: P_C, symbol: C, role: complexity}
+  - {id: P_K, symbol: K, role: consistency}
+  - {id: P_E, symbol: E, def: "C/K"}
+  - {id: P_R, symbol: R, role: recursive_depth, note: "≠ Ρ"}
+  - {id: P_OMEGA, symbol: Ω, def: "(1/Φ)dΦ/dt·(1/R)dR/dt"}
+  - {id: P_OMEGA2, symbol: Ω², def: "∫Φ·Ω dτ"}
+  - {id: P_RHO, symbol: Ρ, role: relational, note: Greek_rho}
+  - {id: P_SIGMA, symbol: Σ, def: "∫Ρ dΡ"}
+symbol_collisions:
+  - {symbols: [R, Ρ], note: "DO NOT MERGE"}

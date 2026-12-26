@@ -1,0 +1,6 @@
+issues:
+  - {id: U01, aspect: Σ, issue: "F10.1 vs F10.2 OPEN", status: CONFLICT}
+  - {id: U02, aspect: Φ, issue: "master eq coefficients INCOMPLETE"}
+  - {id: U03, issue: "full page provenance PARTIAL"}
+  - {id: U04, symbols: [R,Ρ], issue: "collision risk"}
+status_summary: PARTIALLY_COMPLETE
