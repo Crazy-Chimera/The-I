@@ -1,0 +1,42 @@
+# Render Blueprint – THE I Core
+# https://render.com/docs/blueprint-spec
+
+services:
+  - type: web
+    name: the-i
+    runtime: python
+    plan: starter
+    region: frankfurt
+    buildCommand: pip install -r requirements.txt
+    startCommand: python -m the_i.main
+    envVars:
+      - key: PYTHONPATH
+        value: src
+      - key: APP_ENV
+        value: production
+      - key: APP_HOST
+        value: 0.0.0.0
+      - key: APP_PORT
+        value: 10000
+      - key: DEEPSEEK_API_KEY
+        sync: false
+      - key: DEEPSEEK_BASE_URL
+        value: https://api.deepseek.com
+      - key: DEEPSEEK_MODEL
+        value: deepseek-reasoner
+      - key: MEMORY_DB_PATH
+        value: /opt/render/project/src/data/memory.db
+      - key: DEFAULT_REGISTER
+        value: the-i
+      - key: DEFAULT_PROFILE
+        value: the-i
+      - key: PHI_DEFAULT
+        value: "0.95"
+      - key: R_DEFAULT
+        value: "12"
+      - key: OMEGA_DEFAULT
+        value: "0.88"
+      - key: E_DEFAULT
+        value: "0.85"
+    healthCheckPath: /health
+    autoDeploy: true
