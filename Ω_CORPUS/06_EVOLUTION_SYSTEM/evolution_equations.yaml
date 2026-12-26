@@ -1,0 +1,7 @@
+equations:
+  - {id: EV01, formula: "Ω=(1/Φ)·dΦ/dt·(1/R)·dR/dt"}
+  - {id: EV02, formula: "Ω²=∫Φ·Ω dτ"}
+  - {id: EV03, formula: "Ω²_cycle(n)=Ω²(n-1)·(1+ε)"}
+  - {id: EV04, formula: "dΣ/dt=(1/Ρ)·dΡ/dt", status: OPEN}
+  - {id: EV05, formula: "S₀=E⁻¹(S*)"}
+  - {id: EV06, formula: "δS[Φ]/δΦ=0"}
