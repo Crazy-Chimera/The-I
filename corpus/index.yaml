@@ -1,41 +1,17 @@
-version: "1.0"
+version: "1.1"
+status: COMPLETE_WITH_UNRESOLVED_ISSUES
 layers:
-  - id: phi
-    file: 01-phi.md
-    formulas: [F1.1, F1.3, F1.4]
-  - id: omega
-    file: 02-omega.md
-    formulas: [F2.1]
-  - id: omega2
-    file: 03-omega2.md
-    formulas: [F3.1]
-  - id: phi-omega2
-    file: 04-phi-omega2.md
-    formulas: [F4.1]
-  - id: gamma
-    file: 05-gamma.md
-    formulas: [F5.1]
-  - id: pi
-    file: 06-pi.md
-    formulas: [F6.1]
-  - id: psi
-    file: 07-psi.md
-    formulas: [F7.1]
-  - id: theta
-    file: 08-theta.md
-    formulas: [F8.1]
-  - id: rho
-    file: 09-rho.md
-    formulas: [F9.1]
-  - id: sigma
-    file: 10-sigma.md
-    formulas: [F10.1]
-  - id: iota
-    file: 11-iota.md
-    formulas: [F11.1, F11.2]
-  - id: agent-omega
-    file: 12-agent-omega.md
-    formulas: [F12.1]
-  - id: architect-omega
-    file: 13-architect-omega.md
-    formulas: [F13.1]
+  - {id: phi, file: 01-phi.md, formulas: [F1.1, F1.3, F1.4, F_S0, F_mass, F_tau]}
+  - {id: omega, file: 02-omega.md, formulas: [F2.1]}
+  - {id: omega2, file: 03-omega2.md, formulas: [F3.1, F3.2, F_DM, F_DE]}
+  - {id: phi-omega2, file: 04-phi-omega2.md, formulas: [F4.1, F4.2]}
+  - {id: gamma, file: 05-gamma.md, formulas: [F5.1, F5.1b, F5.2, F5.5]}
+  - {id: pi, file: 06-pi.md, formulas: [F6.1, F6.1b, F6.2]}
+  - {id: psi, file: 07-psi.md, formulas: [F7.1, F7.1b, F7.2]}
+  - {id: theta, file: 08-theta.md, formulas: [F8.1, F8.2, F8.3]}
+  - {id: rho, file: 09-rho.md, formulas: [F9.1, F9.2]}
+  - {id: sigma, file: 10-sigma.md, formulas: [F10.1, F10.2, F10.3]}
+  - {id: iota, file: 11-iota.md, formulas: [F11.1, F11.3, F11.4, F11.5, F11.6]}
+  - {id: agent-omega, file: 12-agent-omega.md, formulas: [F12.1]}
+  - {id: architect-omega, file: 13-architect-omega.md, formulas: [F13.1]}
+unresolved: [U01_Σ, U02_master_eq, U03_provenance, U04_R_vs_Ρ]
