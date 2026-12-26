@@ -1,0 +1,14 @@
+sources:
+  - {id: S01, aspect: Φ, status: PARTIAL}
+  - {id: S02, aspect: Ω, status: PARTIAL}
+  - {id: S03, aspect: Ω², status: PARTIAL}
+  - {id: S04, aspect: ΦΩ², status: STUB}
+  - {id: S05, aspect: Γ, status: STUB}
+  - {id: S06, aspect: Π, status: STUB}
+  - {id: S07, aspect: Ψ, status: STUB}
+  - {id: S08, aspect: Θ, status: STUB}
+  - {id: S09, aspect: Ρ, status: STUB}
+  - {id: S10, aspect: Σ, status: PARTIAL}
+  - {id: S11, aspect: ΙΩΤΑ, status: STUB}
+  - {id: S12, aspect: Agent_Ω, status: STUB}
+  - {id: S13, aspect: Architect_Ω, status: STUB}
